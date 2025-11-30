@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Password</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="styless.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="flex justify-center items-center min-h-screen bg-gray-100">
+
+    <div class="mobile-frame mx-auto relative" style="background-color: #FEF9F2; width: 414px; height: 904px;"> 
+
+        <div class="absolute w-full h-[108px] bg-[#123524] top-0 left-0">
+            <div class="absolute w-full h-[30px] bg-white top-0 left-0">
+                <span class="header-time-text" style="position: absolute; top: 8px; left: 21px;">11:11</span>
+                <i class="fas fa-signal" style="position: absolute; top: 5px; left: 346px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-wifi" style="position: absolute; top: 5px; left: 320px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-battery-three-quarters" style="position: absolute; top: 5px; left: 371px; font-size: 14px; color: #000000;"></i>
+            </div>
+            <div class="absolute rounded-full bg-white" style="width: 62px; height: 61px; top: 38px; left: 21px;">
+                <img src="logo.png" alt="University Logo" style="position: absolute; width: 56px; height: 56px; top: 3px; left: 3px; object-fit: cover;">
+            </div>
+            <span style="position: absolute; top: 60px; left: 100px; width: 230px; height: 18px; font-family: Peralta, serif; font-weight: 400; font-size: 14px; color: #FFFFFF; text-align: center;">ACADEMY OF KNOWLEDGE</span>
+        </div>
+        
+        <button id="backToAccountBtn" class="absolute z-10" style="top: 119px; left: 9px; width: 40px; height: 40px; font-size: 30px; color: #000000; display: flex; align-items: center; justify-content: center;">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="absolute account-profile-large-bg" style="top: 178px; left: 144px;">
+            <i class="fas fa-user-circle text-gray-500 text-6xl"></i>
+        </div>
+
+        <div class="account-info-container-step3" style="position: relative;"> 
+
+            <div class="account-info-header-box" style="margin-top: 91px;"> 
+                <span class="account-info-header-text">Change Password</span>
+            </div>
+            
+            <label class="label-absolute" style="top: 166px; left: 21px;">Current Password</label>
+            <input type="password" class="input-box-absolute-step3 account-input-text" placeholder="Enter current password" style="top: 191px; left: 21px;">
+
+            <label class="label-absolute" style="top: 252px; left: 21px;">New Password</label>
+            <input type="password" class="input-box-absolute-step3 account-input-text" placeholder="Enter new password" style="top: 277px; left: 21px;">
+            
+            <label class="label-absolute" style="top: 338px; left: 21px;">Confirm New Password</label>
+            <input type="password" class="input-box-absolute-step3 account-input-text" placeholder="Confirm new password" style="top: 363px; left: 21px;">
+
+            <button id="saveChangesBtn" class="save-button-box" style="top: 550px; left: 91px;">
+                <span class="save-button-text">Save Changes</span>
+            </button>
+            
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="instructor-steps.js"></script> 
+</body>
+</html>

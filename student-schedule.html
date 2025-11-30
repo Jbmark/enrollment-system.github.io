@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="flex justify-center items-center min-h-screen" style="background-color: #FEF9F2;">
+
+    <div class="mobile-frame mx-auto relative" style="width: 414px; height: 896px;"> 
+
+        <div class="absolute w-full h-[108px] bg-[#123524] top-0 left-0">
+            <div class="absolute w-full h-[30px] bg-white top-0 left-0">
+                <span class="header-time-text" style="position: absolute; top: 8px; left: 21px;">11:11</span>
+                <i class="fas fa-signal" style="position: absolute; top: 5px; left: 346px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-wifi" style="position: absolute; top: 5px; left: 320px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-battery-three-quarters" style="position: absolute; top: 5px; left: 371px; font-size: 14px; color: #000000;"></i>
+            </div>
+            <div class="absolute rounded-full bg-white" style="width: 62px; height: 61px; top: 38px; left: 21px;">
+                <img src="logo.png" alt="University Logo" style="position: absolute; width: 56px; height: 56px; top: 3px; left: 3px; object-fit: cover;">
+            </div>
+            <span style="position: absolute; top: 60px; left: 100px; width: 230px; height: 18px; font-family: Peralta, serif; font-weight: 400; font-size: 14px; color: #FFFFFF; text-align: center;">ACADEMY OF KNOWLEDGE</span>
+        </div>
+        
+        <button id="backToPreviousBtn" class="absolute z-10" style="top: 119px; left: 9px; width: 40px; height: 40px; font-size: 30px; color: #000000; display: flex; align-items: center; justify-content: center;">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+       <h1 style="
+            position: absolute; top: 158px; left: 85px; 
+            width: 227px; height: 54px; 
+            font-family: Inter, sans-serif; font-weight: 500; font-size: 32px; 
+            color: #000000; text-align: center;
+        ">Class Schedule</h1>
+
+        <div style="
+            position: absolute; top: 212px; left: 74px; 
+            width: 264px; height: 0px; 
+            border-top: 1px solid #000000;
+        "></div>
+
+        <div class="schedule-days-container" style="top: 239px; left: 20px;">
+            
+            <button class="day-button-base" id="day-monday" style="top: 21px; left: 13px;">
+                <i class="fas fa-calendar-alt day-icon"></i> <span>Monday</span>
+            </button>
+            <button class="day-button-base" id="day-tuesday" style="top: 21px; left: 134px;">
+                <i class="fas fa-calendar-alt day-icon"></i> <span>Tuesday</span>
+            </button>
+            <button class="day-button-base" id="day-wednesday" style="top: 21px; left: 258px;">
+                <i class="fas fa-calendar-alt day-icon"></i> <span>Wednesday</span>
+            </button>
+
+            <button class="day-button-base" id="day-thursday" style="top: 104px; left: 13px;">
+                <i class="fas fa-calendar-alt day-icon"></i> <span>Thursday</span>
+            </button>
+            <button class="day-button-base" id="day-friday" style="top: 104px; left: 141px;">
+                <i class="fas fa-calendar-alt day-icon"></i> <span>Friday</span>
+            </button>
+            <button class="day-button-base" id="day-saturday" style="top: 104px; left: 253px;">
+                <i class="fas fa-calendar-alt day-icon"></i> <span>Saturday</span>
+            </button>
+
+            <img src="logo.png" alt="Logo" class="frame-33-logo" style="top: 185px; left: 20px;">
+            <img src="logo.png" alt="Logo" class="frame-33-logo" style="top: 185px; left: 268px;">
+            
+            <button class="day-button-base" id="day-sunday" style="top: 187px; left: 141px;">
+                <i class="fas fa-calendar-alt day-icon"></i> <span>Sunday</span>
+            </button>
+
+        </div>
+        
+        <div class="schedule-header-row" style="top: 534px; left: 33px;">
+            <span class="col-subject">Subject</span>
+            <span class="col-description">Description</span>
+            <span class="col-instructor">Instructor</span>
+            <span class="col-unit">Unit</span>
+        </div>
+
+        <div class="schedule-list-scroll-container" style="top: 577px; left: 20px;">
+            
+            <div class="subject-item-frame">
+                <div class="subject-item-rectangle"></div>
+                <div class="subject-item-content">
+                    <span class="subject-item-text item-subject-code">ITE 18 - CH1</span>
+                    <span class="subject-item-text item-description">APPLICATION DEVELOPMENT AND EMERGING TECHNOLOGIES</span>
+                    <span class="subject-item-text item-instructor">Araneta, Glaicel</span>
+                    <span class="subject-item-text item-unit">3</span>
+                </div>
+            </div>
+
+            <div class="subject-item-frame">
+                <div class="subject-item-rectangle"></div>
+                <div class="subject-item-content">
+                    <span class="subject-item-text item-subject-code">ITE 16 - AJ1</span>
+                    <span class="subject-item-text item-description">INFORMATION MANAGEMENT</span>
+                    <span class="subject-item-text item-instructor">Asis, Jenelyn</span>
+                    <span class="subject-item-text item-unit">3</span>
+                </div>
+            </div>
+
+            <div class="subject-item-frame">
+                <div class="subject-item-rectangle"></div>
+                <div class="subject-item-content">
+                    <span class="subject-item-text item-subject-code">IS 124 - ABE1</span>
+                    <span class="subject-item-text item-description">IS THEORIES AND PRACTICES</span>
+                    <span class="subject-item-text item-instructor">Almonteros, Jayrhom</span>
+                    <span class="subject-item-text item-unit">3</span>
+                </div>
+            </div>
+            
+            <div class="subject-item-frame">
+                <div class="subject-item-rectangle"></div>
+                <div class="subject-item-content">
+                    <span class="subject-item-text item-subject-code">CSC 106 - BK1</span>
+                    <span class="subject-item-text item-description">SOFTWARE ENGINEERING 1</span>
+                    <span class="subject-item-text item-instructor">Presbitero, James</span>
+                    <span class="subject-item-text item-unit">3</span>
+                </div>
+            </div>
+            
+        </div>
+        </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="student-schedule.js"></script> 
+</body>
+</html>

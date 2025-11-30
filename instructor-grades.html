@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor Grade Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styless.css"> 
+</head>
+<body class="flex justify-center items-center min-h-screen bg-gray-100">
+
+    <div class="mobile-frame relative w-[414px] h-[896px] bg-[#FEF9F2] mx-auto">
+
+        <!-- HEADER -->
+        <div class="absolute w-full h-[108px] bg-[#123524] top-0 left-0">
+            <div class="absolute w-full h-[30px] bg-white top-0 left-0">
+                <span class="absolute top-2 left-5 text-[14px] font-semibold">11:11</span>
+                <i class="fas fa-signal absolute top-1 left-[346px] text-[14px]"></i>
+                <i class="fas fa-wifi absolute top-1 left-[320px] text-[14px]"></i>
+                <i class="fas fa-battery-three-quarters absolute top-1 left-[371px] text-[14px]"></i>
+            </div>
+            <div class="absolute w-[62px] h-[61px] bg-white rounded-full top-[38px] left-5 flex justify-center items-center">
+                <img src="logo.png" alt="University Logo" class="w-[56px] h-[56px] object-cover">
+            </div>
+            <span class="absolute top-[60px] left-[100px] w-[230px] text-center text-white text-[14px] font-serif">ACADEMY OF KNOWLEDGE</span>
+        </div>
+
+        <!-- BACK BUTTON -->
+        <button id="backToBtn" class="absolute top-[124px] left-[12px] text-black text-2xl">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <!-- PAGE TITLE -->
+        <span class="absolute top-[157px] left-[53px] text-[22px] font-bold">Grade Management</span>
+        <hr class="absolute top-[212px] left-[42px] w-[330px] border border-gray-500">
+
+        <!-- CLASS CARDS -->
+        <div class="absolute top-[311px] left-[27px] w-[361px] flex flex-col gap-4">
+            <!-- Class 1 -->
+            <div class="class-card relative bg-white border-2 border-gray-400 shadow-md rounded-[15px] p-4 cursor-pointer">
+                <span class="font-medium text-[16px]">ITE 18 - APPLICATION DEVELOPMENT AND EMERGING TECHNOLOGIES</span>
+                <span class="absolute top-[73px] left-4 text-[15px]">Semester: 1st, SY: 2025-2026</span>
+                <i class="fas fa-chevron-down absolute top-[15px] right-4 rotate-[-90deg]"></i>
+            </div>
+
+            <!-- Class 2 -->
+            <div class="class-card relative bg-white border-2 border-gray-400 shadow-md rounded-[15px] p-4 cursor-pointer">
+                <span class="font-medium text-[16px]">IS 124 - IS THEORIES AND PRACTICES</span>
+                <span class="absolute top-[73px] left-4 text-[15px]">Semester: 1st, SY: 2025-2026</span>
+                <i class="fas fa-chevron-down absolute top-[15px] right-4 rotate-[-90deg]"></i>
+            </div>
+
+            <!-- Class 3 -->
+            <div class="class-card relative bg-white border-2 border-gray-400 shadow-md rounded-[15px] p-4 cursor-pointer">
+                <span class="font-medium text-[16px]">CSC 106 - SOFTWARE ENGINEERING</span>
+                <span class="absolute top-[73px] left-4 text-[15px]">Semester: 1st, SY: 2025-2026</span>
+                <i class="fas fa-chevron-down absolute top-[15px] right-4 rotate-[-90deg]"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="instructor-grades.js"></script>
+</body>
+</html>

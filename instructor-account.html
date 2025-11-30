@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Settings</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="flex justify-center items-center min-h-screen bg-gray-100">
+
+    <div class="mobile-frame mx-auto relative" style="background-color: #FEF9F2; width: 414px; height: 896px;"> 
+
+        <div class="absolute w-full h-[108px] bg-[#123524] top-0 left-0">
+            <div class="absolute w-full h-[30px] bg-white top-0 left-0">
+                <span class="header-time-text" style="position: absolute; top: 8px; left: 21px;">11:11</span>
+                <i class="fas fa-signal" style="position: absolute; top: 5px; left: 346px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-wifi" style="position: absolute; top: 5px; left: 320px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-battery-three-quarters" style="position: absolute; top: 5px; left: 371px; font-size: 14px; color: #000000;"></i>
+            </div>
+            <div class="absolute rounded-full bg-white" style="width: 62px; height: 61px; top: 38px; left: 21px;">
+                <img src="logo.png" alt="University Logo" style="position: absolute; width: 56px; height: 56px; top: 3px; left: 3px; object-fit: cover;">
+            </div>
+            <span style="position: absolute; top: 60px; left: 100px; width: 230px; height: 18px; font-family: Peralta, serif; font-weight: 400; font-size: 14px; color: #FFFFFF; text-align: center;">ACADEMY OF KNOWLEDGE</span>
+        </div>
+
+        <h1 style="position: absolute; top: 158px; left: 85px; width: 227px; height: 54px; font-family: Inter, sans-serif; font-weight: 500; font-size: 30px; color: #000000; text-align: center;">Account Settings</h1>
+
+        <div style="position: absolute; top: 212px; left: 74px; width: 264px; height: 0px; border-top: 1px solid #000000;"></div>
+        
+        <div class="account-main-container">
+
+            <div class="account-profile-wrapper">
+                <div class="account-profile-bg">
+                    <i class="fas fa-user-circle account-profile-icon"></i>
+                </div>
+            </div>
+
+            <div class="account-buttons-stack">
+
+                <button id="accountInfoBtn" class="account-option-btn group">
+                    <span class="account-option-text">Account Information</span>
+                </button>
+
+                <button id="personalInfoBtn" class="account-option-btn group">
+                    <span class="account-option-text">Personal Information</span>
+                </button>
+
+                <button id="changePasswordBtn" class="account-option-btn group">
+                    <span class="account-option-text">Change Password</span>
+                </button>
+            </div>
+        </div>
+
+        <button id="logoutBtn" class="absolute account-logout-btn-global" style="top: 744px; left: 153px;">
+            <span class="account-logout-text" style="width: 93px; height: 26px; font-weight: 700;">Logout</span>
+        </button>
+
+        <!-- Instructor Bottom Navigation (Frame 22) -->
+        <div id="bottomNav" class="absolute w-full h-[90px] bg-[#123524] bottom-0 left-0 flex justify-around items-start pt-6">
+            <button id="navAppointmentBtn" style="width: 50px; height: 44px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <i class="fas fa-calendar-alt text-white text-2xl"></i>
+            </button>
+            <button id="navClassesBtn" style="width: 50px; height: 44px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <i class="fas fa-chalkboard-teacher text-white text-2xl"></i>
+            </button>
+            <button id="navGradesBtn" style="width: 50px; height: 44px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <i class="fas fa-poll-h text-white text-2xl"></i>
+            </button>
+            <button id="navStudentsBtn" style="width: 50px; height: 44px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <i class="fas fa-users text-white text-2xl"></i>
+            </button>
+            <button id="navAccountBtn" style="width: 50px; height: 44px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <i class="fas fa-user-cog text-[#85A947] text-2xl"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Logout Confirmation Overlay (Frame 38) -->
+    <div id="logoutOverlay" class="logout-overlay-bg">
+        <div class="logout-overlay-box">
+            
+            <!-- Logout Question Text -->
+            <div class="logout-question-text">
+                DO YOU WANT TO<br>LOG OUT?
+            </div>
+
+            <!-- YES Button (Rectangle 186) -->
+            <button id="logoutYesBtn" class="logout-yes-btn">
+                <span class="logout-btn-text">YES</span>
+            </button>
+
+            <!-- NO Button (Rectangle 187) -->
+            <button id="logoutNoBtn" class="logout-no-btn">
+                <span class="logout-btn-text">NO</span>
+            </button>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="instructor-account.js"></script> 
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</head>
+<body class="flex justify-center items-center min-h-screen" style="background-color: #FEF9F2;">
+    
+    <div class="mobile-frame mx-auto relative overflow-hidden" style="width: 414px; height: 896px; background-color: #FEF9F2;"> 
+
+        <div class="absolute w-full h-[108px] bg-[#123524] top-0 left-0 z-20">
+            <div class="absolute w-full h-[30px] bg-white top-0 left-0">
+                <span style="position: absolute; top: 8px; left: 21px; font-family: Inter; font-weight: 500; font-size: 14px; color: #000000;">11:11</span>
+                <i class="fas fa-signal" style="position: absolute; top: 5px; left: 346px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-wifi" style="position: absolute; top: 5px; left: 320px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-battery-three-quarters" style="position: absolute; top: 5px; left: 371px; font-size: 14px; color: #000000;"></i>
+            </div>
+            <div class="absolute rounded-full bg-white" style="width: 62px; height: 61px; top: 38px; left: 21px;">
+                <img src="logo.png" alt="University Logo" style="position: absolute; width: 56px; height: 56px; top: 3px; left: 3px; object-fit: cover;">
+            </div>
+            <span style="position: absolute; top: 60px; left: 100px; width: 230px; height: 18px; font-family: Peralta, serif; font-weight: 400; font-size: 14px; color: #FFFFFF; text-align: center;">ACADEMY OF KNOWLEDGE</span>
+        </div>
+
+        <button id="backToBtn" class="back-to-button" style="top: 124px; left: 12px;">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <h1 class="grades-title" style="top: 157px; left: 76px; width: 261px; height: 54px;">Appointment</h1>
+
+        <hr class="grades-divider" style="top: 212px; left: 76px; width: 264px;">
+
+        
+        <p class="appointment-label" style="top: 234px; left: 15px;">Select Date:</p>
+        
+        <div class="calendar-frame" style="top: 264px; left: 30px; width: 355px; height: 354px;">
+            <div class="calendar-inner-container" style="width: 100%; height: 100%;">
+                
+                <div id="month-navigation" class="month-navigation">
+                    <button class="nav-button prev-month" id="prevMonthBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="month-select">
+                        <span id="currentMonthYear">June 2025</span>
+                    </div>
+                    <button class="nav-button next-month" id="nextMonthBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <div class="day-names-grid">
+                    <span>S</span>
+                    <span>M</span>
+                    <span>T</span>
+                    <span>W</span>
+                    <span>T</span>
+                    <span>F</span>
+                    <span>S</span>
+                </div>
+
+                <div id="calendar-days" class="calendar-days-grid">
+                    </div>
+            </div>
+        </div>
+
+        
+        <p class="appointment-label" style="top: 641px; left: 25px;">Select Time:</p>
+
+        <div class="time-slot-container" style="top: 671px; left: 0px; width: 414px; height: 138px;">
+            <div id="time-slots" class="time-slots-grid">
+                </div>
+        </div>
+
+        <button id="bookAppointmentBtn" class="book-appointment-btn" style="top: 817px; left: 62px;">
+            Book Appointment
+        </button>
+        
+    </div>
+
+    <div id="bookedOverlay" class="booking-overlay hidden">
+        <div class="booked-modal">
+            <button id="closeModalBtn" class="close-modal-btn"><i class="fas fa-times"></i></button>
+
+            <i class="fas fa-check-circle verified-icon"></i>
+            
+            <p class="booked-success-text">Successfully Booked!</p>
+            
+            <div class="booked-details">
+                <p>Date Selected: <span id="bookedDate"></span></p>
+                <p>Time Selected: <span id="bookedTime"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="student-appointment.js"></script>
+</body>
+</html>

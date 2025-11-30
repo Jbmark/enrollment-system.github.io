@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Clearance</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</head>
+<body class="flex justify-center items-center min-h-screen" style="background-color: #FEF9F2;">
+    
+    <div class="mobile-frame mx-auto relative" style="width: 414px; height: 896px; background-color: #FEF9F2;"> 
+
+        <div class="absolute w-full h-[108px] bg-[#123524] top-0 left-0">
+            <div class="absolute w-full h-[30px] bg-white top-0 left-0">
+                <span style="position: absolute; top: 8px; left: 21px; font-family: Inter; font-weight: 500; font-size: 14px; color: #000000;">11:11</span>
+                <i class="fas fa-signal" style="position: absolute; top: 5px; left: 346px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-wifi" style="position: absolute; top: 5px; left: 320px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-battery-three-quarters" style="position: absolute; top: 5px; left: 371px; font-size: 14px; color: #000000;"></i>
+            </div>
+            
+            <div class="absolute rounded-full bg-white" style="width: 62px; height: 61px; top: 38px; left: 21px;">
+                <img src="logo.png" alt="University Logo" style="position: absolute; width: 56px; height: 56px; top: 3px; left: 3px; object-fit: cover;">
+            </div>
+            <span style="position: absolute; top: 60px; left: 100px; width: 230px; height: 18px; font-family: Peralta, serif; font-weight: 400; font-size: 14px; color: #FFFFFF; text-align: center;">ACADEMY OF KNOWLEDGE</span>
+        </div>
+
+        <button id="backToBtn" class="back-to-button" style="top: 124px; left: 12px;">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="account-profile-image" style="top: 162px; left: 147px; width: 120px; height: 120px;">
+            <i class="fas fa-user-circle text-gray-500" style="font-size: 120px;"></i>
+        </div>
+        
+        <h1 class="clearance-name-text" style="top: 293px; left: 124px; width: 151px; height: 28px;">Name : Mar trix ea</h1>
+        
+        <p class="clearance-detail-text" style="top: 320px; left: 97px; width: 224px; height: 23px;">Program & Yr. Level : BSIS 3</p>
+        
+        <p class="clearance-detail-text" style="top: 347px; left: 132px; width: 135px; height: 19px;">ID no. : 231-0143</p>
+        
+        <hr class="clearance-divider" style="top: 378px; left: 37px; width: 341px;">
+
+        <section class="clearance-status-box" style="top: 391px; left: 98px; width: 220px; height: 45px;">
+            <span class="clearance-status-text" style="width: 166px; height: 24px;">Clearance Status</span>
+        </section>
+
+        <div id="sem1" class="sem-frame active" style="top: 456px; left: 11px; width: 32px; height: 32px;">
+            <i class="fas fa-bookmark" style="font-size: 14px;"></i>
+        </div>
+        <span class="sem-text-label" style="top: 464px; left: 48px; width: 72px; height: 19px;">1st - Sem</span>
+
+        <div id="sem2" class="sem-frame" style="top: 456px; left: 288px; width: 32px; height: 32px;">
+            <i class="fas fa-bookmark" style="font-size: 14px; color: #00000073;"></i>
+        </div>
+        <span class="sem-text-label" style="top: 465px; left: 325px; width: 80px; height: 19px;">2nd - Sem</span>
+
+        <section class="clearance-table-section" style="top: 494px; left: 8px;">
+            <table class="clearance-table" style="width: 397px; height: 363px;">
+                <thead>
+                    <tr style="height: 80px;">
+                        <th style="width: 25%;">Office</th>
+                        <th style="width: 20%;">Status</th>
+                        <th style="width: 35%;">Remarks</th>
+                        <th style="width: 20%;">Date</th>
+                    </tr>
+                </thead>
+                <tbody id="clearanceTableBody">
+                    </tbody>
+            </table>
+        </section>
+        
+        </div>
+
+    <script src="student-my-clearance.js"></script>
+</body>
+</html>

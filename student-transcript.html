@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Transcript</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</head>
+<body class="flex justify-center items-center min-h-screen" style="background-color: #FEF9F2;">
+    
+    <div class="mobile-frame mx-auto relative" style="width: 414px; height: 890px; background-color: #FEF9F2;"> 
+
+        <div class="absolute w-full h-[108px] bg-[#123524] top-0 left-0 z-20">
+            <div class="absolute w-full h-[30px] bg-white top-0 left-0">
+                <span style="position: absolute; top: 8px; left: 21px; font-family: Inter; font-weight: 500; font-size: 14px; color: #000000;">11:11</span>
+                <i class="fas fa-signal" style="position: absolute; top: 5px; left: 346px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-wifi" style="position: absolute; top: 5px; left: 320px; font-size: 14px; color: #000000;"></i>
+                <i class="fas fa-battery-three-quarters" style="position: absolute; top: 5px; left: 371px; font-size: 14px; color: #000000;"></i>
+            </div>
+            
+            <div class="absolute rounded-full bg-white" style="width: 62px; height: 61px; top: 38px; left: 21px;">
+                <img src="logo.png" alt="University Logo" style="position: absolute; width: 56px; height: 56px; top: 3px; left: 3px; object-fit: cover;">
+            </div>
+            <span style="position: absolute; top: 60px; left: 100px; width: 230px; height: 18px; font-family: Peralta, serif; font-weight: 400; font-size: 14px; color: #FFFFFF; text-align: center;">ACADEMY OF KNOWLEDGE</span>
+        </div>
+
+        <button id="backToBtn" class="back-to-button" style="top: 124px; left: 12px;">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <h1 class="grades-title" style="top: 157px; left: 76px; width: 261px; height: 54px;">Transcript</h1>
+
+        <hr class="grades-divider" style="top: 212px; left: 76px; width: 264px;">
+        
+        <i id="printIcon" class="fas fa-print transcript-print-icon" style="top: 202px; left: 375px;"></i>
+
+
+        <div class="transcript-container" style="top: 232px; left: 0px; width: 414px; height: 658px;">
+            
+            <img src="logo.png" alt="University Logo" style="position: absolute; width: 58px; height: 57px; top: 6px; left: 128px; object-fit: cover;">
+            
+            <span class="academy-title-text" style="top: 21px; left: 189px; width: 85px; height: 26px;">ACADEMY OF<br>KNOWLEDGE</span>
+            
+            <p class="transcript-header-text" style="top: 81px; left: 103px; width: 213px; height: 17px; font-size: 13px;">ACADEMY OF KNOWLEDGE</p>
+            
+            <p class="transcript-header-text" style="top: 104px; left: 126px; width: 168px; height: 23px; font-size: 10px; font-weight: 400; line-height: 1.3;">OFFICIAL ACADEMIC TRANSCRIPT</p>
+
+            <div class="student-info-frame-transcript" style="top: 126px; left: 8px; width: 397px; height: 70px;">
+                <div class="info-group-transcript" style="top: 5px; left: 5px;">
+                    <span class="label">Name :</span> 
+                    <span class="value">Mar Trix Ea</span>
+                </div>
+                <div class="info-group-transcript" style="top: 27px; left: 5px;">
+                    <span class="label">Student no. :</span>
+                    <span class="value">231-0143</span>
+                </div>
+                <div class="info-group-transcript" style="top: 49px; left: 5px;">
+                    <span class="label">Status :</span>
+                    <span class="value">Undergraduate</span>
+                </div>
+                
+                <div class="info-group-transcript" style="top: 5px; left: 240px;">
+                    <span class="label">Program :</span>
+                    <span class="value">BSIS</span>
+                </div>
+                <div class="info-group-transcript" style="top: 27px; left: 240px;">
+                    <span class="label">Year Level :</span>
+                    <span class="value">3</span>
+                </div>
+                <div class="info-group-transcript" style="top: 49px; left: 240px;">
+                    <span class="label">GWA :</span>
+                    <span class="value">1.75</span>
+                </div>
+            </div>
+
+            <div class="transcript-scroll-frame" style="top: 216px; left: 5px; width: 398px; height: 442px;">
+                
+                <h3 class="semester-header" style="top: 0px; left: -90px;">1st Semester - 2025-2026</h3>
+
+                <table id="transcriptTable" class="transcript-table" style="top: 22px; left: 13px; width: 375px;">
+                    <thead>
+                        <tr style="height: 58px;">
+                            <th style="width: 25%;">COURSE NO.</th>
+                            <th style="width: 38%;">COURSE TITLE</th>
+                            <th style="width: 20%;">FINAL GRADE</th>
+                            <th style="width: 17%;">CREDITS UNITS</th>
+                        </tr>
+                    </thead>
+                    <tbody id="transcriptTableBody">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="student-transcript.js"></script>
+</body>
+</html>

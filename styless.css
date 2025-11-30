@@ -1,0 +1,482 @@
+/* =======================================================
+   GLOBAL STYLES
+=========================================================*/
+
+/* Mobile Frame (Figma Accurate) */
+.mobile-frame {
+    width: 414px;
+    height: 896px;
+    background: linear-gradient(180deg, #FFF2EB 0%, #85A947 100%);
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Header small time text */
+.header-time-text {
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+}
+
+/* Profile Image First Circle */
+.profile-circle {
+    width: 162px;
+    height: 162px;
+    border-radius: 50%;
+    background: #e5e7eb;
+    border: 1px solid #00000030;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* -------------------------------------------------------
+   TEXT CONSISTENCY
+---------------------------------------------------------*/
+.info-text {
+    font-family: Inter, sans-serif;
+    font-size: 13px;
+    color: #000000;
+    line-height: 1.4;
+}
+
+.info-label {
+    font-weight: 500;
+}
+
+.info-value {
+    font-weight: 400;
+}
+
+/* Line Divider */
+.dashboard-divider {
+    width: 245px;
+    border-top: 1px solid #123524;
+}
+
+/* =======================================================
+   INSTRUCTOR BUTTON STACK
+=========================================================*/
+
+.instructor-button-stack {
+    display: flex;
+    flex-direction: column; /* Stack vertically */
+    /* Calculate gap: Top 467 - (373 + 80) = 14px gap. We use 14px. */
+    gap: 14px; 
+    width: 339px; 
+}
+
+/* Instructor Button Base (Frame 65-69) */
+.instructor-btn {
+    width: 339px;
+    height: 80px;
+    border-radius: 25px;
+    border: 1px solid #000000;
+    background-color: #FFFFFF;
+    position: relative; /* Context for children */
+    transition: all 0.2s ease-in-out;
+}
+
+/* Instructor Button Icon */
+.instructor-icon {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    font-size: 30px; /* Adjusted size for 50x50 space */
+    color: #123524;
+    top: 50%; 
+    transform: translateY(-50%); 
+    left: 36px; /* Exact left coordinate inside button: 39px + 36px = 75px */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Instructor Button Text Styling */
+.instructor-btn-text {
+    position: absolute;
+    font-family: 'Inter', sans-serif; 
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 1;
+    text-align: center;
+    color: #000000;
+    
+    /* Positioned from left: 94px - 39px = 55px offset from container edge */
+    left: 94px; 
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+.instructor-btn:hover {
+    background: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0px 6px 8px rgba(0,0,0,0.35);
+}
+
+
+/* ================================================= */
+/* === CORE GENERAL STYLES (Header, Image, Text) === */
+/* ================================================= */
+
+/* --- Header Time Text (from previous context) --- */
+.header-time-text {
+    font-family: Inter, sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: #000000;
+}
+
+/* --- Account Profile Image (Used across all steps) --- */
+.account-profile-large-bg {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 1px solid #000000;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 10; 
+}
+
+/* --- Rectangle 47: Header Title (Used across all steps) --- */
+.account-info-header-box {
+    width: 252px;
+    height: 55px;
+    border-radius: 15px;
+    border: 2px solid rgba(0, 0, 0, 0.45);
+    background: #FFFFFF;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.4);
+    margin: 0 auto; /* Centering the box */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.account-info-header-text {
+    font-family: Inter, sans-serif;
+    font-weight: 600; /* Semi Bold */
+    font-size: 20px;
+    color: #000000;
+    text-align: center;
+}
+
+.account-input-text {
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #000000;
+}
+
+
+/* =======================================================
+   LOGOUT OVERLAY (same design as Figma)
+=========================================================*/
+
+.logout-overlay-bg {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.logout-overlay-box {
+    width: 383px;
+    height: 230px;
+    background: linear-gradient(180deg, #FEF9F2 0%, #FFF2EB 86%);
+    border: 2px solid #000;
+    border-radius: 10px;
+    box-shadow: 0px 6px 10px rgba(0,0,0,0.4);
+    padding-top: 25px;
+    position: relative;
+}
+
+.logout-question-text {
+    font-family: Inter, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    text-align: center;
+    line-height: 130%;
+    margin-bottom: 25px;
+}
+
+/* Yes Button */
+.logout-yes-btn {
+    width: 155px;
+    height: 55px;
+    background: #28A745;
+    border-radius: 15px;
+    border: 1px solid #000;
+    position: absolute;
+    bottom: 25px;
+    left: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .2s ease;
+}
+
+.logout-yes-btn:hover {
+    background: #238c3c;
+    transform: translateY(-2px);
+}
+
+/* No Button */
+.logout-no-btn {
+    width: 155px;
+    height: 55px;
+    background: #DC3545;
+    border-radius: 15px;
+    border: 1px solid #000;
+    position: absolute;
+    bottom: 25px;
+    right: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .2s ease;
+}
+
+.logout-no-btn:hover {
+    background: #c62e3e;
+    transform: translateY(-2px);
+}
+
+.logout-btn-text {
+    color: #fff;
+    font-family: Inter, sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+/* ================================================= */
+/* === INSTRUCTOR STEP 1 STYLE (using same names) === */
+/* ================================================= */
+
+/* --- Frame 25: Main Content Container (Default Flow Style) --- */
+.account-info-container {
+    position: absolute;
+    width: 367px;
+    height: 474px; /* Default height */
+    top: 271px; /* Default top */
+    left: 21px;
+    border-radius: 15px;
+    border: 1px solid #000000;
+    background: #FFF2EB;
+    padding: 15px 0 15px 0; 
+    box-sizing: border-box;
+}
+
+/* --- Form Content Stack (Default Flow Style) --- */
+.form-content-stack {
+    display: flex;
+    flex-direction: column;
+    padding: 43px 21px 0; /* Top padding to match Figma offset */
+}
+
+.account-label-text {
+    font-family: Inter, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #000000;
+    width: 91px; 
+    margin-bottom: 5px; /* Space between label and input box */
+}
+
+/* --- Default Input Boxes (Flow Style) --- */
+.account-input-box {
+    width: 329px;
+    height: 51px;
+    border-radius: 5px;
+    border: 1px solid #000000;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+}
+
+/* ================================================= */
+/* === INSTRUCTOR: STEP 2 (Absolute Layout) === */
+/* ================================================= */
+
+/* Step 2: Personal Information (Height adjusted for visual fit) */
+.account-info-container-step2 {
+    position: absolute;
+    width: 367px;
+    height: 669px; 
+    top: 224px;   
+    left: 24px;   
+    border-radius: 15px;
+    border: 1px solid #000000;
+    background: #FFF2EB;
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+/* Step 3: Change Password (Height adjusted for visual fit) */
+.account-info-container-step3 {
+    position: absolute;
+    width: 367px;
+    height: 612px; 
+    top: 217px;   
+    left: 21px;   
+    border-radius: 15px;
+    border: 1px solid #000000;
+    background: #FFF2EB;
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+/* --- Absolute Positioning Field Components (Used in Steps 2 & 3 HTML) --- */
+
+.label-absolute {
+    position: absolute;
+    font-family: Inter, sans-serif;
+    font-weight: 500;
+    font-size: 16px; 
+    color: #000000;
+    width: 180px; 
+    height: 30px;
+}
+
+/* DEDICATED Input Boxes for Step 2 (45px height) */
+.input-box-absolute-step2 {
+    position: absolute;
+    width: 329px;
+    height: 45px; /* <-- Crucial 45px height */
+    border-radius: 5px;
+    border: 1px solid #000000;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    box-sizing: border-box;
+}
+
+/* DEDICATED Input Boxes for Step 3 (51px height) */
+.input-box-absolute-step3 {
+    position: absolute;
+    width: 329px;
+    height: 51px; /* <-- Crucial 51px height */
+    border-radius: 5px;
+    border: 1px solid #000000;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    box-sizing: border-box;
+}
+
+/* --- Step 3 Specific Button --- */
+.save-button-box {
+    position: absolute;
+    width: 188px;
+    height: 40px;
+    /* Top/Left position set directly in HTML for Step 3 */
+    border-radius: 10px;
+    background: #123524;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+}
+
+.save-button-text {
+    font-family: Inter, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+/* =======================================================
+   GRADE MANAGEMENT PAGE (Instructor)
+=========================================================*/
+
+/* Page Title */
+.page-title {
+    position: absolute;
+    top: 157px;
+    left: 53px;
+    width: 308px;
+    height: 111px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #123524;
+    text-align: center;
+}
+
+/* Divider Line under title */
+.divider-line {
+    position: absolute;
+    width: 330px;
+    height: 0;
+    top: 212.5px;
+    left: 42px;
+    border-top: 1px solid #123524;
+}
+
+/* Course Card (Rectangle 50/51/52) */
+.course-card {
+    position: absolute;
+    width: 361px;
+    height: 128px;
+    border-radius: 15px;
+    border: 2px solid rgba(0, 0, 0, 0.45);
+    box-shadow: 0px 4px 4px rgba(0,0,0,0.25);
+    left: 27px;
+    background: #fff;
+    padding: 15px;
+}
+
+/* Adjust top per course card */
+.course-card:nth-child(1) { top: 311px; }
+.course-card:nth-child(2) { top: 475px; }
+.course-card:nth-child(3) { top: 635px; }
+
+/* Course Title */
+.course-card .course-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #000;
+}
+
+/* Semester Info */
+.course-card .semester-info {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* Chevron Down Button */
+.course-card .chevron-down {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    right: 20px;
+    top: 30px;
+    transform: rotate(-90deg);
+    font-size: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease-out;
+}
+
+.course-card .chevron-down:hover {
+    transform: rotate(0deg);
+}
